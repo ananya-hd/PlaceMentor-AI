@@ -11,3 +11,4 @@ __pycache__/
 uploads/
 *.pdf
 app_backup.txt
+.venv_new/
